@@ -1,0 +1,72 @@
+{
+    "nodes": [
+        {
+            "id": 1,
+            "label": "Movie",
+            "title": "babam ve oglum",
+            "released": 2005
+        },
+        {
+            "id": 2,
+            "label": "Person",
+            "name": "Fikret Kuşkan"
+        },
+        {
+            "id": 3,
+            "label": "Person",
+            "name": "Çetin Tekindor"
+        },
+        {
+            "id": 4,
+            "label": "Person",
+            "name": "Hümeyra Akbay"
+        },
+        {
+            "id": 5,
+            "label": "Person",
+            "name": "Binnur Kaya"
+        },
+        {
+            "id": 6,
+            "label": "Person",
+            "name": "Yetkin Dikinciler"
+        },
+        {
+            "id": 7,
+            "label": "Person",
+            "name": "çağan ırmak"
+        }
+    ],
+    "links": [
+        {
+            "source": 2,
+            "target": 1,
+            "type": "ACTED_IN"
+        },
+        {
+            "source": 3,
+            "target": 1,
+            "type": "ACTED_IN"
+        },
+        {
+            "source": 4,
+            "target": 1,
+            "type": "ACTED_IN"
+        },
+        {
+            "source": 5,
+            "target": 1,
+            "type": "ACTED_IN"
+        },
+        {
+            "source": 6,
+            "target": 1,
+            "type": "ACTED_IN"
+        },
+        {
+            "source": 7,
+            "target": 1,
+            "type": "DIRECTED"
+        }
+    ]
+}
